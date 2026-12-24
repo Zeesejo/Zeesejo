@@ -1,14 +1,35 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 180'>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-labelledby="title description">
+  <title id="title">Zeeshan Modi — AI and Robotics</title>
+  <desc id="description">Machine learning, robotics and explainable AI.</desc>
   <defs>
-    <linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='0%'>
-      <stop offset='0%' style='stop-color:#0D1117'/>
-      <stop offset='40%' style='stop-color:#2D1B69'/>
-      <stop offset='100%' style='stop-color:#0D1117'/>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0D1827"/>
+      <stop offset="0.57" stop-color="#14263F"/>
+      <stop offset="1" stop-color="#153A43"/>
     </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#65D9B6"/>
+      <stop offset="1" stop-color="#8CBDF5"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#B6D7EB" stroke-opacity=".065"/>
+    </pattern>
   </defs>
-  <rect width='1200' height='180' fill='url(#grad)'/>
-  <path d='M0,100 C150,40 350,160 600,80 C850,0 1050,120 1200,60 L1200,180 L0,180 Z' fill='#A855F7' opacity='0.3'/>
-  <path d='M0,120 C200,60 400,150 600,100 C800,50 1000,130 1200,80 L1200,180 L0,180 Z' fill='#7C3AED' opacity='0.25'/>
-  <text x='600' y='82' font-family='Segoe UI, Arial, sans-serif' font-size='42' font-weight='bold' fill='#FFFFFF' text-anchor='middle'>Zeeshan Modi</text>
-  <text x='600' y='118' font-family='Segoe UI, Arial, sans-serif' font-size='18' fill='#E2D9FF' text-anchor='middle'>AI/ML Engineer | NLP &amp; Computer Vision</text>
+  <rect width="1200" height="250" rx="14" fill="url(#background)"/>
+  <rect width="1200" height="250" rx="14" fill="url(#grid)"/>
+  <path d="M36 40H36V210" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="64" y="65" font-size="16" font-weight="600" letter-spacing="3.3" fill="#6FE0C0">AI &amp; ROBOTICS</text>
+    <text x="60" y="128" font-size="60" font-weight="700" fill="#F5FAFF">Zeeshan Modi</text>
+    <text x="64" y="168" font-size="25" fill="#D9E7F5">Machine learning · Explainable AI · Robotics</text>
+    <text x="64" y="199" font-size="19" fill="#AAC7D9">M.Sc. AIIS · University of Bremen</text>
+  </g>
+  <g stroke="#8CBDF5" stroke-width="1.7" fill="none" opacity=".8">
+    <path d="M770 76L865 42L960 90L1058 54L1154 103M770 76L837 158L960 90L1008 176L1154 103M865 42L837 158L1008 176L1058 54M960 90L960 216"/>
+    <circle cx="960" cy="90" r="44" stroke="#6FE0C0" stroke-dasharray="4 7" opacity=".6"/>
+    <circle cx="960" cy="90" r="63" stroke="#8CBDF5" stroke-opacity=".3"/>
+  </g>
+  <g fill="#A2CFEA"><circle cx="770" cy="76" r="5"/><circle cx="865" cy="42" r="7"/><circle cx="837" cy="158" r="5"/><circle cx="1058" cy="54" r="6"/><circle cx="1154" cy="103" r="5"/><circle cx="1008" cy="176" r="7"/><circle cx="960" cy="216" r="4"/></g>
+  <circle cx="960" cy="90" r="12" fill="#6FE0C0"/>
+  <circle cx="960" cy="90" r="5" fill="#14263F"/>
 </svg>
