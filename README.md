@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Zeeshan Modi — AI and Robotics, M.Sc. AIIS at the University of Bremen" />
+<img src="https://raw.githubusercontent.com/Zeesejo/Zeesejo/55de02e220d24ec79010788a64e8d02ffa2cb789/assets/header.svg" width="100%" alt="Zeeshan Modi — AI and Robotics, M.Sc. AIIS at the University of Bremen" />
 
 **AI/ML Engineer · M.Sc. Artificial Intelligence & Intelligent Systems, University of Bremen**
 
