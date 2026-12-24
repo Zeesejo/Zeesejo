@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Zeeshan Modi — AI/ML Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Zeeshan Modi — AI and Robotics, M.Sc. AIIS at the University of Bremen" />
 
-### Machine Learning · Robotics · Explainable AI · Computer Vision
-
-M.Sc. Artificial Intelligence & Intelligent Systems · University of Bremen
+**AI/ML Engineer · M.Sc. Artificial Intelligence & Intelligent Systems, University of Bremen**
 
 [**Portfolio**](https://litends.com) · [**LinkedIn**](https://linkedin.com/in/zeesejo) · [**Projects**](https://github.com/Zeesejo?tab=repositories) · [**Upstream contributions**](https://github.com/pulls?q=is%3Apr+author%3AZeesejo)
 
@@ -18,9 +16,22 @@ I'm an AI/ML engineer and master's student interested in making intelligent syst
 
 I care about clear research questions, reproducible baselines, numerical correctness, honest evaluation and engineering that other people can build on.
 
+## Featured research & engineering
+
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| **[MedVision-AI](https://github.com/Zeesejo/medvision-ai)** | Unpublished research on chest X-ray classification, label efficiency, explainability, fairness and calibration. | PyTorch · timm · Grad-CAM |
+| **[Traceglass](https://github.com/Zeesejo/traceglass)** · [Demo](https://traceglass-zeesejo.zeesejobs.chatgpt.site/) | Evidence workbench linking claims in AI-generated text to source passages, with a local semantic-review option. | TypeScript · Ollama · Markdown |
+| **[Gravloc](https://github.com/Zeesejo/gravloc)** | Engineering prototype for spacecraft component discovery, datasheet extraction, semantic retrieval and provenance-aware RFQ drafting. Synthetic demo data, not verified procurement data. | Python · FAISS · Sentence Transformers · Streamlit |
+| **[Robotics navigation project](https://github.com/Zeesejo/iis-robot-project-win2025-2026)** | Mapping, localization, global path planning and motion control for a mobile robot. | ROS 2 · A* · LiDAR · RViz |
+| **[Pocket Markdown](https://github.com/Zeesejo/pocket-markdown)** | Android Markdown reader/editor with offline rendering, code highlighting, math, Mermaid diagrams and accessible reading modes. | Android · Markdown |
+| **[EEG motor imagery classification](https://github.com/Zeesejo/eeg-motor-imagery-classification)** | Biosignal preprocessing and comparative machine-learning experiments. | Python · EEG · Signal processing |
+
+Other research experiments: [Pneumothorax shortcut learning](https://github.com/Zeesejo/pneumothorax-shortcut-learning) · [German LLM evaluation toolkit](https://github.com/Zeesejo/german-llm-eval-toolkit).
+
 ## Open-source contributions
 
-I work on upstream issues, regression tests, numerical methods and documentation. These are links to the original projects, not just my forks.
+I contribute upstream fixes, numerical methods, tests and documentation, not just forks. My contributions include a verified merged PyTorch fix and proposed improvements to explainable AI tooling.
 
 | Project | Contribution | Status |
 | --- | --- | --- |
@@ -33,19 +44,6 @@ I work on upstream issues, regression tests, numerical methods and documentation
 | [shapiq #682](https://github.com/mmschlk/shapiq/pull/682) · [#683](https://github.com/mmschlk/shapiq/pull/683) | Optional dependency errors and model-agnostic remove-and-contextualize imputation. | Drafts |
 
 *Status at the time of this profile update (24 Dec 2026); see linked pull requests for current status. Drafts are proposals, not accepted changes. Testing details, limitations and AI-assistance disclosures are in the individual PRs.*
-
-## Selected projects
-
-| Project | Focus | Technologies |
-| --- | --- | --- |
-| **[MedVision-AI](https://github.com/Zeesejo/medvision-ai)** | Unpublished research on chest X-ray classification, label efficiency, explainability, fairness and calibration. | PyTorch · timm · Grad-CAM |
-| **[Traceglass](https://github.com/Zeesejo/traceglass)** · [Demo](https://traceglass-zeesejo.zeesejobs.chatgpt.site/) | Evidence workbench linking claims in AI-generated text to source passages, with a local semantic-review option. | TypeScript · Ollama · Markdown |
-| **[Gravloc](https://github.com/Zeesejo/gravloc)** | Engineering prototype for spacecraft component discovery, datasheet extraction, semantic retrieval and provenance-aware RFQ drafting. Synthetic demo data, not verified procurement data. | Python · FAISS · Sentence Transformers · Streamlit |
-| **[Robotics navigation project](https://github.com/Zeesejo/iis-robot-project-win2025-2026)** | Mapping, localization, global path planning and motion control for a mobile robot. | ROS 2 · A* · LiDAR · RViz |
-| **[Pocket Markdown](https://github.com/Zeesejo/pocket-markdown)** | Android Markdown reader/editor with offline rendering, code highlighting, math, Mermaid diagrams and accessible reading modes. | Android · Markdown |
-| **[EEG motor imagery classification](https://github.com/Zeesejo/eeg-motor-imagery-classification)** | Biosignal preprocessing and comparative machine-learning experiments. | Python · EEG · Signal processing |
-
-Other research experiments: [Pneumothorax shortcut learning](https://github.com/Zeesejo/pneumothorax-shortcut-learning) · [German LLM evaluation toolkit](https://github.com/Zeesejo/german-llm-eval-toolkit).
 
 ## Research interests
 
